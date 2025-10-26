@@ -5,6 +5,8 @@
 
 import SwiftUI
 
+
+
 struct StartPlantView: View {
     @StateObject private var vm = PlantListViewModel()
     @Environment(\.scenePhase) private var scenePhase
