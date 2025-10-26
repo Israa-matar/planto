@@ -24,15 +24,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		15BD25042EAA14250079B562 /* PlantoApp1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PlantoApp1.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		15BD25112EAA14260079B562 /* PlantoApp1Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PlantoApp1Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		15BD251B2EAA14260079B562 /* PlantoApp1UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PlantoApp1UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		15BD25042EAA14250079B562 /* planto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = planto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		15BD25112EAA14260079B562 /* plantoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = plantoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		15BD251B2EAA14260079B562 /* plantoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = plantoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		15BD25062EAA14250079B562 /* PlantoApp1 */ = {
+		15BD25062EAA14250079B562 /* planto */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PlantoApp1;
+			path = planto;
 			sourceTree = "<group>";
 		};
 		15BD25142EAA14260079B562 /* PlantoApp1Tests */ = {
@@ -75,7 +75,7 @@
 		15BD24FB2EAA14250079B562 = {
 			isa = PBXGroup;
 			children = (
-				15BD25062EAA14250079B562 /* PlantoApp1 */,
+				15BD25062EAA14250079B562 /* planto */,
 				15BD25142EAA14260079B562 /* PlantoApp1Tests */,
 				15BD251E2EAA14260079B562 /* PlantoApp1UITests */,
 				15BD25052EAA14250079B562 /* Products */,
@@ -85,9 +85,9 @@
 		15BD25052EAA14250079B562 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				15BD25042EAA14250079B562 /* PlantoApp1.app */,
-				15BD25112EAA14260079B562 /* PlantoApp1Tests.xctest */,
-				15BD251B2EAA14260079B562 /* PlantoApp1UITests.xctest */,
+				15BD25042EAA14250079B562 /* planto.app */,
+				15BD25112EAA14260079B562 /* plantoTests.xctest */,
+				15BD251B2EAA14260079B562 /* plantoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		15BD25032EAA14250079B562 /* PlantoApp1 */ = {
+		15BD25032EAA14250079B562 /* planto */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 15BD25252EAA14260079B562 /* Build configuration list for PBXNativeTarget "PlantoApp1" */;
+			buildConfigurationList = 15BD25252EAA14260079B562 /* Build configuration list for PBXNativeTarget "planto" */;
 			buildPhases = (
 				15BD25002EAA14250079B562 /* Sources */,
 				15BD25012EAA14250079B562 /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				15BD25062EAA14250079B562 /* PlantoApp1 */,
+				15BD25062EAA14250079B562 /* planto */,
 			);
-			name = PlantoApp1;
+			name = planto;
 			packageProductDependencies = (
 			);
 			productName = PlantoApp1;
-			productReference = 15BD25042EAA14250079B562 /* PlantoApp1.app */;
+			productReference = 15BD25042EAA14250079B562 /* planto.app */;
 			productType = "com.apple.product-type.application";
 		};
-		15BD25102EAA14260079B562 /* PlantoApp1Tests */ = {
+		15BD25102EAA14260079B562 /* plantoTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 15BD25282EAA14260079B562 /* Build configuration list for PBXNativeTarget "PlantoApp1Tests" */;
+			buildConfigurationList = 15BD25282EAA14260079B562 /* Build configuration list for PBXNativeTarget "plantoTests" */;
 			buildPhases = (
 				15BD250D2EAA14260079B562 /* Sources */,
 				15BD250E2EAA14260079B562 /* Frameworks */,
@@ -133,16 +133,16 @@
 			fileSystemSynchronizedGroups = (
 				15BD25142EAA14260079B562 /* PlantoApp1Tests */,
 			);
-			name = PlantoApp1Tests;
+			name = plantoTests;
 			packageProductDependencies = (
 			);
 			productName = PlantoApp1Tests;
-			productReference = 15BD25112EAA14260079B562 /* PlantoApp1Tests.xctest */;
+			productReference = 15BD25112EAA14260079B562 /* plantoTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		15BD251A2EAA14260079B562 /* PlantoApp1UITests */ = {
+		15BD251A2EAA14260079B562 /* plantoUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 15BD252B2EAA14260079B562 /* Build configuration list for PBXNativeTarget "PlantoApp1UITests" */;
+			buildConfigurationList = 15BD252B2EAA14260079B562 /* Build configuration list for PBXNativeTarget "plantoUITests" */;
 			buildPhases = (
 				15BD25172EAA14260079B562 /* Sources */,
 				15BD25182EAA14260079B562 /* Frameworks */,
@@ -156,11 +156,11 @@
 			fileSystemSynchronizedGroups = (
 				15BD251E2EAA14260079B562 /* PlantoApp1UITests */,
 			);
-			name = PlantoApp1UITests;
+			name = plantoUITests;
 			packageProductDependencies = (
 			);
 			productName = PlantoApp1UITests;
-			productReference = 15BD251B2EAA14260079B562 /* PlantoApp1UITests.xctest */;
+			productReference = 15BD251B2EAA14260079B562 /* plantoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 15BD24FF2EAA14250079B562 /* Build configuration list for PBXProject "PlantoApp1" */;
+			buildConfigurationList = 15BD24FF2EAA14250079B562 /* Build configuration list for PBXProject "planto" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				15BD25032EAA14250079B562 /* PlantoApp1 */,
-				15BD25102EAA14260079B562 /* PlantoApp1Tests */,
-				15BD251A2EAA14260079B562 /* PlantoApp1UITests */,
+				15BD25032EAA14250079B562 /* planto */,
+				15BD25102EAA14260079B562 /* plantoTests */,
+				15BD251A2EAA14260079B562 /* plantoUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		15BD25132EAA14260079B562 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 15BD25032EAA14250079B562 /* PlantoApp1 */;
+			target = 15BD25032EAA14250079B562 /* planto */;
 			targetProxy = 15BD25122EAA14260079B562 /* PBXContainerItemProxy */;
 		};
 		15BD251D2EAA14260079B562 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 15BD25032EAA14250079B562 /* PlantoApp1 */;
+			target = 15BD25032EAA14250079B562 /* planto */;
 			targetProxy = 15BD251C2EAA14260079B562 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -494,7 +494,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PlantoApp1.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PlantoApp1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/planto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/planto";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
@@ -520,7 +520,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PlantoApp1.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PlantoApp1";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/planto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/planto";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
@@ -578,7 +578,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		15BD24FF2EAA14250079B562 /* Build configuration list for PBXProject "PlantoApp1" */ = {
+		15BD24FF2EAA14250079B562 /* Build configuration list for PBXProject "planto" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				15BD25232EAA14260079B562 /* Debug */,
@@ -587,7 +587,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		15BD25252EAA14260079B562 /* Build configuration list for PBXNativeTarget "PlantoApp1" */ = {
+		15BD25252EAA14260079B562 /* Build configuration list for PBXNativeTarget "planto" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				15BD25262EAA14260079B562 /* Debug */,
@@ -596,7 +596,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		15BD25282EAA14260079B562 /* Build configuration list for PBXNativeTarget "PlantoApp1Tests" */ = {
+		15BD25282EAA14260079B562 /* Build configuration list for PBXNativeTarget "plantoTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				15BD25292EAA14260079B562 /* Debug */,
@@ -605,7 +605,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		15BD252B2EAA14260079B562 /* Build configuration list for PBXNativeTarget "PlantoApp1UITests" */ = {
+		15BD252B2EAA14260079B562 /* Build configuration list for PBXNativeTarget "plantoUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				15BD252C2EAA14260079B562 /* Debug */,
